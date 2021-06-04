@@ -37,8 +37,10 @@ pip install Mockup-0.0.1.tar.gz
 python lib/command/command_pro.py [オプション]
 ```
 
-
+<br>
 オプション一覧
+
+
 | オプション | パラメータの有無 | パラメータ（有の場合） | 説明 |
 | ------------- | ------------- | ------------- | ------------- |
 | -i  | 有 | 読み込みconfigファイルのディレクトリ | configファイルを sacluster/config/config.json 以外のファイルを読み込む |
@@ -50,15 +52,11 @@ python lib/command/command_pro.py [オプション]
 | -dryrun | 無 | - | 試運転モード(API を仕様しない処理のみ実行) |
 
 
-# Note
-
-注意点などがあれば書く
-
 # Author
 
 * 作成者： Sho Tsukiyama（＠ShoTsukiyama）, Keigo Takahira（@k-takahi）, Saki Masui（＠saki0311）
 * 所属： Kyushu Institute of Technology
-* E-mail:
+* E-mail:sakura.hpc2020@gmail.com
 
 * About us: https://qiita.com/hpc2020
 
