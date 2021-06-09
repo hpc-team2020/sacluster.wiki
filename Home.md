@@ -1,6 +1,10 @@
+<br>
+
 # sacluster
 
-クラスタ構築に特化したクラスタ構築時にユーザの手間を軽減するスクリプトシステム __（現在はクラスタ構築の機能のみ公開中）__
+クラスタ構築に特化したクラスタ構築時にユーザの手間を軽減するスクリプトシステム <br>__（現在はクラスタ構築の機能のみ公開中）__
+
+<br>
 
 # Features
 
@@ -19,15 +23,17 @@
 - クラスタ削除 (7/15_公開予定)
 - クラスタ変更 (7/15_公開予定)
 
-
-
-
-
+<br>
 
 # DEMO
 
-"sacluster"の魅力が直感的に伝えわるデモ動画や図解を載せる
+### saclusterのデモ動画
 
+<br>
+
+![名称未設定](https://user-images.githubusercontent.com/32956197/121409560-9f528a80-c99c-11eb-9967-7e092c406f56.gif)
+
+<br>
 
 # Requirement
 
@@ -43,9 +49,11 @@ saclusterを動かすのに必要なライブラリなど
 * requests 2.23.0
 * pandas 1.0.3
 
+<br>
+
 # Usage
 
-プロトタイプの実行方法
+__プロトタイプの実行方法__
 
 ```bash
 git clone https://github.com/hpc-team2020/sacluster.git
@@ -56,7 +64,8 @@ python lib/command/command_pro.py [オプション]
 ```
 
 <br>
-オプション一覧
+
+__オプション一覧__
 
 
 | オプション | パラメータの有無 | パラメータ（有の場合） | 説明 |
@@ -69,6 +78,7 @@ python lib/command/command_pro.py [オプション]
 | -a | 無 | - | クラスタ作成後、自動起動を行う |
 | -dryrun | 無 | - | 試運転モード(API を仕様しない処理のみ実行) |
 
+<br>
 
 # Author
 
@@ -77,6 +87,8 @@ python lib/command/command_pro.py [オプション]
 * E-mail:sakura.hpc2020@gmail.com　（担当：益井）
 
 * About us: https://qiita.com/hpc2020
+
+<br>
 
 # License
 
