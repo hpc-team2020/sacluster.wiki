@@ -1,4 +1,5 @@
 <br>
+
 configパラメータ定義時はconfigパラメータ名に加えて、5つのsectionのパラメータ定義する必要がある。 <br>
 5つのセクションとその概要を以下に示す。<br>
 
@@ -9,7 +10,9 @@ configパラメータ定義時はconfigパラメータ名に加えて、5つのs
 | NFS | 任意 | NFSに関する設定 |
 | Zone | *必須 | Zoneに関する設定 |
 | Monitor | 任意 | 通知機能に関する設定 |
+
 <br>
+
 **Compute section**
 
 | パラメータ名 | 説明 |
@@ -23,6 +26,7 @@ configパラメータ定義時はconfigパラメータ名に加えて、5つのs
 | OS in compute node | コンピュートノードの OS |
 | Compute switch | コンピュート switch の有無 |
 <br>
+
 **Head section**
 
 | パラメータ名 | 説明 |
@@ -34,6 +38,7 @@ configパラメータ定義時はconfigパラメータ名に加えて、5つのs
 | Connection type between server and disk for head node | ヘッドノードのディスク接続方法 |
 | OS in head node | ヘッドノードの OS |
 <br>
+
 **NFS section**
 
 | パラメータ名 | 説明 |
@@ -43,6 +48,7 @@ configパラメータ定義時はconfigパラメータ名に加えて、5つのs
 | NFS type | ゾーン毎のnfsのtype |
 | NFS size | ゾーン毎のnfsのsize |
 <br>
+
 **ZONE section**
 
 | パラメータ名 | 説明 |
@@ -52,6 +58,7 @@ configパラメータ定義時はconfigパラメータ名に加えて、5つのs
 | Zone in head node | ヘッドノードのゾーンの選択（複数ゾーン必要時） |
 | The number of compute node in {zone} | Zone毎のコンピュートノードの数（複数ゾーン必要時） |
 <br>
+
 **Monitor section**
 
 | パラメータ名 | 説明 |
