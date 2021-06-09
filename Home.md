@@ -1,19 +1,37 @@
 # sacluster
 
-クラスタ構築に特化したクラスタ構築時にユーザの手間を軽減するスクリプトシステム
+クラスタ構築に特化したクラスタ構築時にユーザの手間を軽減するスクリプトシステム __（現在はクラスタ構築の機能のみ公開中）__
+
+# Features
+
+ユーザーがクラスタ構築のためのパラメータを指定するとSaclusterはAPIを生成し、実行します。<br>
+設定はテンプレート化されるため、同じ構造のクラスタを構築する際はパラメータを再度指定する必要はありません。
+
+### saclusterのメリット
+- 少数のパラメータで簡単にクラスタ構築が可能
+- 構築の際、画面に向き合う必要がない
+- 何度も同じ設定を行う必要がない
+
+### saclusterの主な機能
+- クラスタ構築　（公開済）
+- クラスタ起動 （7/3_公開予定）
+- クラスタ停止 （7/3_公開予定）
+- クラスタ削除 (7/15_公開予定)
+- クラスタ変更 (7/15_公開予定)
+
+
+
+
 
 
 # DEMO
 
 "sacluster"の魅力が直感的に伝えわるデモ動画や図解を載せる
 
-# Features
-
-"sacluster"のセールスポイントや差別化などを説明する
 
 # Requirement
 
-"sacluster"を動かすのに必要なライブラリなどを列挙する
+saclusterを動かすのに必要なライブラリなど
 
 * OS: macOS Big Sur、macOS Catalina
 * Python 3.7.7
@@ -56,7 +74,7 @@ python lib/command/command_pro.py [オプション]
 
 * 作成者： Sho Tsukiyama（＠ShoTsukiyama）, Keigo Takahira（@k-takahi）, Saki Masui（＠saki0311）
 * 所属： Kyushu Institute of Technology
-* E-mail:sakura.hpc2020@gmail.com
+* E-mail:sakura.hpc2020@gmail.com　（担当：益井）
 
 * About us: https://qiita.com/hpc2020
 
